@@ -74,15 +74,15 @@
       "60 km/h dokumentiert (vor Kauf prüfen)"
     ],
     "postal_code": "39218",
-    "price": "3.500 € VB",
+    "price": "3.000 € VB",
     "risks": [],
-    "score": 209,
+    "score": 216,
     "score_breakdown": {
       "condition": 0,
       "distance": 19,
       "documents": 90,
       "legal_specification": 80,
-      "price": 20,
+      "price": 27,
       "risk": 0,
       "technology": 0
     },
