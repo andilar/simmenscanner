@@ -30,6 +30,37 @@
     "url": "https://www.kleinanzeigen.de/s-anzeige/simson-schwalbe-kr51-1-kr51-startet-kba-papiere-1973-moped-mofa/2899572388-305-18136"
   },
   {
+    "description": "Hallo, verkaufe hier meine blaue Simson S51 (Baujahr 1986) mit echten KBA-Papieren (60 km/h). Das Moped springt super an, der 4-Gang-Motor läuft absolut ruhig und sauber. Es ist fahrbereit und immer zuverlässig gewesen. Ausstattung: • Verbaut...",
+    "distance_km": 77,
+    "id": "3588557701",
+    "image_url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb0df091-e3e0-4546-853e-d5aeccd0d573?rule=$_59.AUTO",
+    "location": "39218 Schönebeck",
+    "mileage": "",
+    "model": "S51",
+    "model_year": "1986",
+    "online_since": "02.12.2026",
+    "positives": [
+      "KBA-Nachweis (laut Anbieter)",
+      "60 km/h dokumentiert (vor Kauf prüfen)",
+      "Fahrbereit (laut Anbieter)"
+    ],
+    "postal_code": "39218",
+    "price": "3.500 € VB",
+    "risks": [],
+    "score": 224,
+    "score_breakdown": {
+      "condition": 15,
+      "distance": 19,
+      "documents": 90,
+      "legal_specification": 80,
+      "price": 20,
+      "risk": 0,
+      "technology": 0
+    },
+    "title": "Simson S51 Blau Bj. 1986 – 4-Gang, 12V, Enduro-Rahmen, KBA-Papier",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/simson-s51-blau-bj-1986-4-gang-12v-enduro-rahmen-kba-papier/3588557701-305-2180"
+  },
+  {
     "description": "Festpreis!!!!!! Ich möchte gern meine Simson verkaufen, bin dieses Jahr vielleicht 3 mal gefahren und zum rumstehen ist sie zu Schade. Verbaut ist ein Durchzugstarker 4 Gang Motor der locker seine 60kmh schafft. Des weiteren ist eine DDR Elektro...",
     "distance_km": 77,
     "id": "3569827079",
@@ -58,35 +89,5 @@
     },
     "title": "Simson S51 4 Gang mit Kba Papiere",
     "url": "https://www.kleinanzeigen.de/s-anzeige/simson-s51-4-gang-mit-kba-papiere/3569827079-305-2180"
-  },
-  {
-    "description": "Hallo, verkaufe hier meine blaue Simson S51 (Baujahr 1986) mit echten KBA-Papieren (60 km/h). Das Moped springt super an, der 4-Gang-Motor läuft absolut ruhig und sauber. Ausstattung: • Verbaut ist eine 12V-Unterbrecherzündung. • Originaler E...",
-    "distance_km": 77,
-    "id": "3588557701",
-    "image_url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb0df091-e3e0-4546-853e-d5aeccd0d573?rule=$_59.AUTO",
-    "location": "39218 Schönebeck",
-    "mileage": "",
-    "model": "S51",
-    "model_year": "1986",
-    "online_since": "02.12.2026",
-    "positives": [
-      "KBA-Nachweis (laut Anbieter)",
-      "60 km/h dokumentiert (vor Kauf prüfen)"
-    ],
-    "postal_code": "39218",
-    "price": "3.000 € VB",
-    "risks": [],
-    "score": 216,
-    "score_breakdown": {
-      "condition": 0,
-      "distance": 19,
-      "documents": 90,
-      "legal_specification": 80,
-      "price": 27,
-      "risk": 0,
-      "technology": 0
-    },
-    "title": "Simson S51 Blau Bj. 1986 – 4-Gang, 12V, Enduro-Rahmen, KBA-Papier",
-    "url": "https://www.kleinanzeigen.de/s-anzeige/simson-s51-blau-bj-1986-4-gang-12v-enduro-rahmen-kba-papier/3588557701-305-2180"
   }
 ]
