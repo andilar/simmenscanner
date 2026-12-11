@@ -1,5 +1,36 @@
 [
   {
+    "description": "Simson S51 mit 60 Km/h KBA Papiere!! Wurde komplett Neuaufgebaut. Viele Umbauten wie 12V Vape, LED Blinker. Sport Lenker usw. Natürlich alles Zugelassen und mit E Nummer oder ABE. Läuft sehr schön. Bremsen wurden frisch nochmal gemacht und eingest...",
+    "distance_km": 81,
+    "id": "3596552142",
+    "image_url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd9e737b-457a-4606-a338-a3690282040e?rule=$_59.AUTO",
+    "location": "37619 Bodenwerder",
+    "mileage": "",
+    "model": "S51",
+    "model_year": "1984",
+    "online_since": "Heute",
+    "positives": [
+      "KBA-Nachweis (laut Anbieter)",
+      "60 km/h dokumentiert (vor Kauf prüfen)",
+      "VAPE-Zündung"
+    ],
+    "postal_code": "37619",
+    "price": "3.500 €",
+    "risks": [],
+    "score": 254,
+    "score_breakdown": {
+      "condition": 0,
+      "distance": 19,
+      "documents": 90,
+      "legal_specification": 80,
+      "price": 20,
+      "risk": 0,
+      "technology": 45
+    },
+    "title": "NEUAUFBAU!! Simson S51 4 Gang 12V Vape KBA Papiere 60 Km/h!!",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/neuaufbau-simson-s51-4-gang-12v-vape-kba-papiere-60-km-h-/3596552142-305-19759"
+  },
+  {
     "description": "Verkauft wird hier: Simson Schwalbe KR51/1 KR51 Baujahr 1973 Farbe: blau Inklusive KBA Papiere 60 km/h Motor startet Motor dreht, Getriebe schaltet Ein paar arbeiten müssen noch investiert werden. Moped sollte restauriert werden und Elektrik ge...",
     "distance_km": 82,
     "id": "2899572388",
@@ -8,7 +39,7 @@
     "mileage": "",
     "model": "KR51/1",
     "model_year": "1973",
-    "online_since": "Heute",
+    "online_since": "Gestern",
     "positives": [
       "KBA-Nachweis (laut Anbieter)",
       "60 km/h dokumentiert (vor Kauf prüfen)"
@@ -59,35 +90,5 @@
     },
     "title": "Simson S51 Blau Bj. 1986 – 4-Gang, 12V, Enduro-Rahmen, KBA-Papier",
     "url": "https://www.kleinanzeigen.de/s-anzeige/simson-s51-blau-bj-1986-4-gang-12v-enduro-rahmen-kba-papier/3588557701-305-2180"
-  },
-  {
-    "description": "Festpreis!!!!!! Ich möchte gern meine Simson verkaufen, bin dieses Jahr vielleicht 3 mal gefahren und zum rumstehen ist sie zu Schade. Verbaut ist ein Durchzugstarker 4 Gang Motor der locker seine 60kmh schafft. Des weiteren ist eine DDR Elektro...",
-    "distance_km": 77,
-    "id": "3569827079",
-    "image_url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/60/60ba74f5-81a1-4e0f-ab84-8e9ed28cb4e5?rule=$_59.AUTO",
-    "location": "39218 Schönebeck",
-    "mileage": "",
-    "model": "S51",
-    "model_year": "",
-    "online_since": "13.11.2026",
-    "positives": [
-      "KBA-Nachweis (laut Anbieter)",
-      "60 km/h dokumentiert (vor Kauf prüfen)"
-    ],
-    "postal_code": "39218",
-    "price": "2.999 €",
-    "risks": [],
-    "score": 216,
-    "score_breakdown": {
-      "condition": 0,
-      "distance": 19,
-      "documents": 90,
-      "legal_specification": 80,
-      "price": 27,
-      "risk": 0,
-      "technology": 0
-    },
-    "title": "Simson S51 4 Gang mit Kba Papiere",
-    "url": "https://www.kleinanzeigen.de/s-anzeige/simson-s51-4-gang-mit-kba-papiere/3569827079-305-2180"
   }
 ]
